@@ -9,3 +9,4 @@ backend/models/*.pkl
 backend/data/dataset.csv
 .DS_Store
 .vscode/
+.claude/

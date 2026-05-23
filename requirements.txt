@@ -7,7 +7,6 @@ scikit-learn
 pandas
 numpy
 joblib
-anthropic
 python-dotenv
 nltk
 datasets
