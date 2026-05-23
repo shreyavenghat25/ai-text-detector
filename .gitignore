@@ -1,7 +1,11 @@
-venv/
+ venv/
 __pycache__/
 *.pyc
 .env
 node_modules/
 frontend/dist/
+frontend/.vite/
 backend/models/*.pkl
+backend/data/dataset.csv
+.DS_Store
+.vscode/

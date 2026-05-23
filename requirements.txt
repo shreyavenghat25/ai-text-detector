@@ -11,3 +11,6 @@ anthropic
 python-dotenv
 nltk
 datasets
+python-docx
+pypdf
+python-multipart
